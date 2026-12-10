@@ -1,0 +1,4 @@
+# The shell scripts run inside WSL, so they must keep Unix line endings on Windows.
+* text=auto eol=lf
+*.png binary
+*.mp4 binary

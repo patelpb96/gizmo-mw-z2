@@ -1,0 +1,11 @@
+Possible warning to be aware of from file ./mw_z2.params:   Tag 'TimeBetStatistics' was specified, but it is being ignored -- make sure this is intended!
+Possible warning to be aware of from file ./mw_z2.params:   Tag 'UnitMagneticField_in_gauss' was specified, but it is being ignored -- make sure this is intended!
+Possible warning to be aware of from file ./mw_z2.params:   Tag 'AGS_DesNumNgb' was specified, but it is being ignored -- make sure this is intended!
+Possible warning to be aware of from file ./mw_z2.params:   Tag 'ErrTolIntAccuracy' was specified, but it is being ignored -- make sure this is intended!
+Possible warning to be aware of from file ./mw_z2.params:   Tag 'CourantFac' was specified, but it is being ignored -- make sure this is intended!
+Possible warning to be aware of from file ./mw_z2.params:   Tag 'MaxRMSDisplacementFac' was specified, but it is being ignored -- make sure this is intended!
+Possible warning to be aware of from file ./mw_z2.params:   Tag 'ErrTolForceAcc' was specified, but it is being ignored -- make sure this is intended!
+Possible warning to be aware of from file ./mw_z2.params:   Tag 'ErrTolTheta' was specified, but it is being ignored -- make sure this is intended!
+Possible warning to be aware of from file ./mw_z2.params:   Tag 'SNe_Energy_Renormalization' was specified, but it is being ignored -- make sure this is intended!
+Possible warning to be aware of from file ./mw_z2.params:   Tag 'StellarMassLoss_Rate_Renormalization' was specified, but it is being ignored -- make sure this is intended!
+Possible warning to be aware of from file ./mw_z2.params:   Tag 'StellarMassLoss_Energy_Renormalization' was specified, but it is being ignored -- make sure this is intended!

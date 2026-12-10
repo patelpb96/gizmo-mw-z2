@@ -1,0 +1,49 @@
+diff --git a/Makefile b/Makefile
+index cac6508..c6eac38 100644
+--- a/Makefile
++++ b/Makefile
+@@ -256,6 +256,24 @@ MPICHLIB = #
+ OPT     += -DDISABLE_ALIGNED_ALLOC -DCHIMES_USE_DOUBLE_PRECISION #
+ endif
+ 
++#----------------------------
++ifeq ($(SYSTYPE),"wsl-mamba")
++CC       =  mpicc
++CXX      =  mpicxx
++FC       =  $(CC)
++OPTIMIZE = -fcommon -O2 -g -funroll-loops
++MKL_INCL = #
++MKL_LIBS = #
++GSL_INCL = -I$(CONDA_ENV)/include
++GSL_LIBS = -L$(CONDA_ENV)/lib -Wl,-rpath,$(CONDA_ENV)/lib
++FFTW_INCL= -I$(CONDA_ENV)/include
++FFTW_LIBS= -L$(CONDA_ENV)/lib
++HDF5INCL = -I$(CONDA_ENV)/include -DH5_USE_16_API
++HDF5LIB  = -L$(CONDA_ENV)/lib -lhdf5 -lz
++MPICHLIB = #
++OPT     += -DDISABLE_ALIGNED_ALLOC
++endif
++
+ #----------------------------
+ ifeq ($(SYSTYPE),"github-ubuntu")
+ CC       =  mpicc
+diff --git a/Makefile.systype b/Makefile.systype
+index fd29488..0d0136e 100644
+--- a/Makefile.systype
++++ b/Makefile.systype
+@@ -1,14 +1 @@
+-# Select Target Computer
+-#
+-# Please copy this file to Makefile.systype and uncomment your
+-# system. Don't commit changes to this file unless you add support for
+-# a new system.
+-#
+-#############
+-
+-SYSTYPE="github-ubuntu"
+-#SYSTYPE="Frontera"
+-#SYSTYPE="MacBookCellar"
+-#SYSTYPE="Expanse"
+-#SYSTYPE="CaltechHPC"
+-#SYSTYPE="RUSTY"
++SYSTYPE="wsl-mamba"

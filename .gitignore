@@ -1,0 +1,8 @@
+# Movie frames: 101 PNGs, about 48 MB. The movie is built from them; one frame is kept for the README.
+frames/*
+!frames/frame_0100.png
+frames_test/
+
+# Python and editor leftovers
+__pycache__/
+*.pyc
